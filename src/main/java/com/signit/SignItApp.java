@@ -154,8 +154,8 @@ public class SignItApp extends Application {
     private void showToast(String message, boolean error) {
         toastLabel.setText(message);
         toastBox.setStyle(error
-                ? "-fx-border-color: #EF4444; -fx-background-color: #1F1215;"
-                : "-fx-border-color: #00E5FF; -fx-background-color: #0F172A;");
+                ? "-fx-border-color: #EF4444; -fx-background-color: #0A0A0A;"
+                : "-fx-border-color: #FFFFFF; -fx-background-color: #0A0A0A;");
         toastBox.setVisible(true);
 
         PauseTransition pause = new PauseTransition(Duration.seconds(3.5));

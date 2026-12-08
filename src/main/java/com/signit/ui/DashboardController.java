@@ -39,9 +39,9 @@ public class DashboardController extends AbstractScreenController {
 
         // Stat Cards
         HBox statsRow = new HBox(16,
-                buildStatCard("TOTAL SIGNED DOCUMENTS", signedCountLabel, "#00E5FF"),
-                buildStatCard("TOTAL VERIFIED DOCUMENTS", verifiedCountLabel, "#10B981"),
-                buildStatCard("FAILED VERIFICATION ATTEMPTS", failedCountLabel, "#EF4444")
+                buildStatCard("TOTAL SIGNED DOCUMENTS", signedCountLabel, "#FFFFFF"),
+                buildStatCard("TOTAL VERIFIED DOCUMENTS", verifiedCountLabel, "#FFFFFF"),
+                buildStatCard("FAILED VERIFICATION ATTEMPTS", failedCountLabel, "#F87171")
         );
 
         // Quick Actions Card

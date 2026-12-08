@@ -1,293 +1,325 @@
-/* SignIt Cybersecurity Dark Theme */
+/* SignIt — Minimalist Cyber Monochrome (Black & White) Theme */
 .root {
-    -fx-base: #0A0F1A;
-    -fx-background-color: #0A0F1A;
-    -fx-text-fill: #F1F5F9;
-    -fx-font-family: "Inter", "Segoe UI", "DejaVu Sans", sans-serif;
-    -fx-font-size: 13px;
+    -fx-base: #000000;
+    -fx-background-color: #000000;
+    -fx-text-fill: #FAFAFA;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", "DejaVu Sans", sans-serif;
+    -fx-font-size: 12.5px;
 }
 
 .sidebar {
-    -fx-background-color: #0F172A;
-    -fx-border-color: #1E293B;
+    -fx-background-color: #050505;
+    -fx-border-color: #1F1F1F;
     -fx-border-width: 0 1 0 0;
 }
 
 .brand-title {
-    -fx-font-size: 20px;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 19px;
     -fx-font-weight: bold;
-    -fx-text-fill: #F8FAFC;
+    -fx-text-fill: #FFFFFF;
 }
 
 .brand-subtitle {
-    -fx-font-size: 11px;
-    -fx-text-fill: #00E5FF;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 10px;
+    -fx-text-fill: #71717A;
     -fx-font-weight: bold;
 }
 
 .nav-button {
     -fx-background-color: transparent;
-    -fx-text-fill: #94A3B8;
-    -fx-font-size: 13px;
+    -fx-text-fill: #71717A;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 12.5px;
     -fx-font-weight: bold;
-    -fx-padding: 11 16 11 16;
-    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 0 2;
     -fx-cursor: hand;
     -fx-alignment: CENTER_LEFT;
 }
 
 .nav-button:hover {
-    -fx-background-color: #1E293B;
-    -fx-text-fill: #F1F5F9;
+    -fx-background-color: #111111;
+    -fx-text-fill: #E4E4E7;
 }
 
 .nav-button-active {
-    -fx-background-color: rgba(0, 229, 255, 0.12);
-    -fx-text-fill: #00E5FF;
-    -fx-border-color: rgba(0, 229, 255, 0.35);
-    -fx-border-width: 1;
-    -fx-border-radius: 8;
+    -fx-background-color: #141414;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 0 0 0 2;
+    -fx-border-radius: 0 4 4 0;
+    -fx-background-radius: 0 4 4 0;
 }
 
 .screen-title {
-    -fx-font-size: 22px;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 20px;
     -fx-font-weight: bold;
-    -fx-text-fill: #F8FAFC;
+    -fx-text-fill: #FFFFFF;
 }
 
 .screen-subtitle {
-    -fx-font-size: 13px;
-    -fx-text-fill: #94A3B8;
+    -fx-font-size: 12px;
+    -fx-text-fill: #71717A;
 }
 
 .card {
-    -fx-background-color: #111827;
-    -fx-border-color: #1E293B;
+    -fx-background-color: #080808;
+    -fx-border-color: #1F1F1F;
     -fx-border-width: 1;
-    -fx-border-radius: 12;
-    -fx-background-radius: 12;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
     -fx-padding: 18;
 }
 
 .stat-card {
-    -fx-background-color: #111827;
-    -fx-border-color: #1E293B;
+    -fx-background-color: #080808;
+    -fx-border-color: #1F1F1F;
     -fx-border-width: 1;
-    -fx-border-radius: 12;
-    -fx-background-radius: 12;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
     -fx-padding: 18;
 }
 
 .stat-value {
-    -fx-font-size: 30px;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 32px;
     -fx-font-weight: bold;
-    -fx-text-fill: #F8FAFC;
+    -fx-text-fill: #FFFFFF;
 }
 
 .stat-label {
-    -fx-font-size: 12px;
-    -fx-text-fill: #94A3B8;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 10.5px;
+    -fx-text-fill: #71717A;
     -fx-font-weight: bold;
 }
 
 .section-header {
-    -fx-font-size: 15px;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 13px;
     -fx-font-weight: bold;
-    -fx-text-fill: #E2E8F0;
+    -fx-text-fill: #E4E4E7;
 }
 
 .mono-text {
-    -fx-font-family: "JetBrains Mono", "Fira Code", "DejaVu Sans Mono", monospace;
-    -fx-font-size: 12px;
-    -fx-text-fill: #CBD5E1;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #D4D4D8;
 }
 
 .drop-zone {
-    -fx-background-color: #0B1220;
-    -fx-border-color: #334155;
-    -fx-border-width: 2;
-    -fx-border-style: segments(8, 6);
-    -fx-border-radius: 12;
-    -fx-background-radius: 12;
+    -fx-background-color: #050505;
+    -fx-border-color: #27272A;
+    -fx-border-width: 1.5;
+    -fx-border-style: segments(6, 5);
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
     -fx-padding: 28;
     -fx-cursor: hand;
 }
 
 .drop-zone:hover, .drop-zone-active {
-    -fx-border-color: #00E5FF;
-    -fx-background-color: rgba(0, 229, 255, 0.06);
+    -fx-border-color: #FFFFFF;
+    -fx-background-color: #0E0E0E;
 }
 
 .btn-primary {
-    -fx-background-color: #00B8D4;
-    -fx-text-fill: #04101A;
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #000000;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
-    -fx-padding: 10 18 10 18;
-    -fx-background-radius: 8;
+    -fx-font-size: 12px;
+    -fx-padding: 9 18 9 18;
+    -fx-background-radius: 4;
+    -fx-border-color: #FFFFFF;
+    -fx-border-radius: 4;
     -fx-cursor: hand;
 }
 
 .btn-primary:hover {
-    -fx-background-color: #00E5FF;
+    -fx-background-color: #D4D4D8;
+    -fx-border-color: #D4D4D8;
 }
 
 .btn-primary:disabled {
-    -fx-opacity: 0.45;
+    -fx-opacity: 0.35;
 }
 
 .btn-secondary {
-    -fx-background-color: #1E293B;
-    -fx-text-fill: #E2E8F0;
+    -fx-background-color: #0A0A0A;
+    -fx-text-fill: #FAFAFA;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
-    -fx-padding: 10 16 10 16;
-    -fx-background-radius: 8;
-    -fx-border-color: #334155;
-    -fx-border-radius: 8;
+    -fx-font-size: 12px;
+    -fx-padding: 9 16 9 16;
+    -fx-background-radius: 4;
+    -fx-border-color: #27272A;
+    -fx-border-radius: 4;
     -fx-cursor: hand;
 }
 
 .btn-secondary:hover {
-    -fx-background-color: #334155;
+    -fx-background-color: #18181B;
+    -fx-border-color: #52525B;
+}
+
+.btn-secondary:disabled {
+    -fx-opacity: 0.35;
 }
 
 .btn-danger {
-    -fx-background-color: rgba(239, 68, 68, 0.16);
-    -fx-text-fill: #FCA5A5;
+    -fx-background-color: #0A0A0A;
+    -fx-text-fill: #F87171;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
+    -fx-font-size: 12px;
     -fx-padding: 8 14 8 14;
-    -fx-background-radius: 8;
-    -fx-border-color: rgba(239, 68, 68, 0.4);
-    -fx-border-radius: 8;
+    -fx-background-radius: 4;
+    -fx-border-color: #3F3F46;
+    -fx-border-radius: 4;
     -fx-cursor: hand;
 }
 
 .btn-danger:hover {
-    -fx-background-color: rgba(239, 68, 68, 0.30);
+    -fx-background-color: rgba(239, 68, 68, 0.14);
+    -fx-border-color: #EF4444;
 }
 
 .text-field, .password-field, .text-area, .combo-box {
-    -fx-background-color: #0B1220;
-    -fx-text-fill: #F1F5F9;
-    -fx-border-color: #334155;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
+    -fx-background-color: #050505;
+    -fx-text-fill: #FAFAFA;
+    -fx-prompt-text-fill: #52525B;
+    -fx-border-color: #27272A;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
     -fx-padding: 8 12 8 12;
 }
 
 .text-field:focused, .password-field:focused, .text-area:focused, .combo-box:focused {
-    -fx-border-color: #00E5FF;
+    -fx-border-color: #FFFFFF;
 }
 
 .combo-box .list-cell {
-    -fx-background-color: #0B1220;
-    -fx-text-fill: #F1F5F9;
+    -fx-background-color: #050505;
+    -fx-text-fill: #FAFAFA;
 }
 
 .combo-box-popup .list-view {
-    -fx-background-color: #111827;
-    -fx-border-color: #334155;
+    -fx-background-color: #080808;
+    -fx-border-color: #27272A;
 }
 
 .combo-box-popup .list-view .list-cell:hover {
-    -fx-background-color: #1E293B;
+    -fx-background-color: #18181B;
 }
 
 .table-view {
-    -fx-background-color: #0B1220;
-    -fx-border-color: #1E293B;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
+    -fx-background-color: #050505;
+    -fx-border-color: #1F1F1F;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
 }
 
 .table-view .column-header-background {
-    -fx-background-color: #111827;
+    -fx-background-color: #0A0A0A;
 }
 
 .table-view .column-header {
     -fx-background-color: transparent;
-    -fx-border-color: #1E293B;
+    -fx-border-color: #1F1F1F;
     -fx-border-width: 0 0 1 0;
     -fx-padding: 8 10 8 10;
 }
 
 .table-view .column-header .label {
-    -fx-text-fill: #94A3B8;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
+    -fx-text-fill: #71717A;
     -fx-font-weight: bold;
-    -fx-font-size: 11px;
+    -fx-font-size: 10.5px;
 }
 
 .table-row-cell {
-    -fx-background-color: #0B1220;
-    -fx-text-fill: #E2E8F0;
-    -fx-border-color: #1E293B;
+    -fx-background-color: #050505;
+    -fx-text-fill: #E4E4E7;
+    -fx-border-color: #141414;
     -fx-border-width: 0 0 1 0;
 }
 
 .table-row-cell:odd {
-    -fx-background-color: #0F172A;
+    -fx-background-color: #0A0A0A;
 }
 
 .table-row-cell:selected {
-    -fx-background-color: rgba(0, 229, 255, 0.14);
+    -fx-background-color: #18181B;
 }
 
 .table-cell {
-    -fx-text-fill: #E2E8F0;
+    -fx-text-fill: #E4E4E7;
     -fx-padding: 8 10 8 10;
 }
 
 .progress-bar {
-    -fx-pref-height: 10;
+    -fx-pref-height: 6;
 }
 
 .progress-bar > .track {
-    -fx-background-color: #1E293B;
-    -fx-background-radius: 6;
+    -fx-background-color: #18181B;
+    -fx-background-radius: 2;
 }
 
 .progress-bar > .bar {
-    -fx-background-color: #00E5FF;
-    -fx-background-radius: 6;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 2;
 }
 
 .badge-valid {
-    -fx-background-color: rgba(16, 185, 129, 0.16);
+    -fx-background-color: #0A0A0A;
     -fx-text-fill: #34D399;
-    -fx-border-color: rgba(16, 185, 129, 0.4);
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
-    -fx-padding: 4 10 4 10;
+    -fx-border-color: rgba(52, 211, 153, 0.45);
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 3 8 3 8;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
-    -fx-font-size: 11px;
+    -fx-font-size: 10.5px;
 }
 
 .badge-invalid {
-    -fx-background-color: rgba(239, 68, 68, 0.16);
+    -fx-background-color: #0A0A0A;
     -fx-text-fill: #F87171;
-    -fx-border-color: rgba(239, 68, 68, 0.4);
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
-    -fx-padding: 4 10 4 10;
+    -fx-border-color: rgba(248, 113, 113, 0.45);
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 3 8 3 8;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
-    -fx-font-size: 11px;
+    -fx-font-size: 10.5px;
 }
 
 .badge-info {
-    -fx-background-color: rgba(0, 229, 255, 0.14);
-    -fx-text-fill: #22D3EE;
-    -fx-border-color: rgba(0, 229, 255, 0.35);
-    -fx-border-radius: 6;
-    -fx-background-radius: 6;
-    -fx-padding: 4 10 4 10;
+    -fx-background-color: #0A0A0A;
+    -fx-text-fill: #FAFAFA;
+    -fx-border-color: #3F3F46;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-padding: 3 8 3 8;
+    -fx-font-family: "JetBrainsMono Nerd Font", "JetBrains Mono", "Hack", monospace;
     -fx-font-weight: bold;
-    -fx-font-size: 11px;
+    -fx-font-size: 10.5px;
 }
 
 .toast-bar {
-    -fx-background-color: #1E293B;
-    -fx-border-color: #00E5FF;
-    -fx-border-radius: 8;
-    -fx-background-radius: 8;
+    -fx-background-color: #0A0A0A;
+    -fx-border-color: #FFFFFF;
+    -fx-border-width: 1;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
     -fx-padding: 10 16 10 16;
 }
 
